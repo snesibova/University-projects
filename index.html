@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sneakers</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">sneakers</div>
+
+    <nav>
+        <a href="#">Collections</a>
+        <a href="#">Men</a>
+        <a href="#">Women</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <div class="header-right">
+        <div class="cart-icon" onclick="toggleCart()">🛒</div>
+        <div class="avatar">👤</div>
+    </div>
+</header>
+
+<div class="cart-box" id="cartBox">
+    <h3>Cart</h3>
+
+    <div id="cartContent">
+        <p class="empty">Your cart is empty.</p>
+    </div>
+</div>
+
+<main>
+
+    <section class="gallery">
+
+        <div class="main-image" onclick="openLightbox()">
+            <img id="mainImage"
+                 src="shoe1.png"
+                 alt="Sneaker">
+        </div>
+
+        <div class="thumbnails">
+
+            <img onclick="changeImage(1)"
+                 src="shoe1.png">
+
+            <img onclick="changeImage(2)"
+                 src="shoe2.png">
+
+            <img onclick="changeImage(3)"
+                 src="shoe3.png">
+
+            <img onclick="changeImage(4)"
+                 src="shoe4.png">
+
+        </div>
+
+    </section>
+
+
+    <section class="product-info">
+
+        <p class="company">SNEAKER COMPANY</p>
+
+        <h1>Fall Limited Edition Sneakers</h1>
+
+        <p class="description">
+            These low-profile sneakers are your perfect casual wear companion.
+            Featuring a durable rubber outer sole, they'll withstand everything
+            the weather can offer.
+        </p>
+
+        <div class="price">
+            <span>$125.00</span>
+            <b>50%</b>
+        </div>
+
+        <p class="old-price">$250.00</p>
+
+        <div class="purchase">
+
+            <div class="quantity">
+                <button onclick="decrease()">−</button>
+                <span id="quantity">0</span>
+                <button onclick="increase()">+</button>
+            </div>
+
+            <button class="add-cart" onclick="addToCart()">
+                🛒 Add to cart
+            </button>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<div class="lightbox" id="lightbox">
+
+    <button class="close" onclick="closeLightbox()">×</button>
+
+    <button class="prev" onclick="previousImage()">‹</button>
+
+    <img id="lightboxImage"
+         src="shoe1.png">
+
+    <button class="next" onclick="nextImage()">›</button>
+
+    <div class="lightbox-thumbnails">
+
+        <img onclick="changeLightboxImage(1)"
+             src="shoe1.png">
+
+        <img onclick="changeLightboxImage(2)"
+             src="shoe2.png">
+
+        <img onclick="changeLightboxImage(3)"
+             src="shoe3.png">
+
+        <img onclick="changeLightboxImage(4)"
+             src="shoe4.png">
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
